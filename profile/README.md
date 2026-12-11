@@ -64,6 +64,6 @@ Data visualization is key to understanding large, complex datasets and processes
 ## Links
 
 - 💼 LinkedIn — [https://www.linkedin.com/company/eurovis-2026](https://www.linkedin.com/company/eurovis-2026/)
-- 🦋 Bluesky — [<!-- TODO: add official EuroVis Bluesky profile URL here once available -->](https://bsky.app/profile/eurovisconf.bsky.social)
+- 🦋 Bluesky — [https://bsky.app/profile/eurovisconf.bsky.social](https://bsky.app/profile/eurovisconf.bsky.social)
 - 📖 Eurographics Association — [https://www.eurographics.org](https://www.eurographics.org)
 - 🗄️ Eurographics Digital Library (proceedings) — [https://diglib.eg.org](https://diglib.eg.org)
